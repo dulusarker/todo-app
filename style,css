@@ -1,0 +1,34 @@
+body {
+  font-family: sans-serif;
+  background: #eef6ff;
+  padding: 16px;
+}
+.card {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+input, button {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+ul { list-style: none; padding: 0; }
+li {
+  background: #f1f5f9;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
